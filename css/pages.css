@@ -1937,3 +1937,8 @@ footer .fgrid li{margin-bottom:6px!important}
 .hero .title.co2 .hlogo3{filter:none;aspect-ratio:568.12/194.57;background:var(--lime);-webkit-mask:url(../img/req9-logo.svg) left center/contain no-repeat;mask:url(../img/req9-logo.svg) left center/contain no-repeat}
 .hero .title.co2 .hlogo3,.hero .title.co2 .kick{margin-left:clamp(2.6px,.5vw,9.8px)!important}
 .hero .title.co2 h1{font-weight:300!important} /* Таня 2026-12-19: CODE FIRST in Onest at the logo's stroke weight */
+
+@media(max-width:860px){
+.s-sec:has(.s-fib) .fibl{margin:0 -4.7vw!important;padding:18px calc(4.7vw + 6px) 20px!important;background:linear-gradient(90deg,#d9e5f1,#e2ecf6 50%,#e7f2f8)} /* Таня 2026-12-19: list on the fibroblast image background, attached to it */
+.s-sec:has(.s-fib) .fibl li:last-child{border-bottom:0}
+}
