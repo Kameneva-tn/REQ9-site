@@ -1135,7 +1135,7 @@ body{position:relative}
 .bpsy.gl .bpsyr{visibility:hidden}
 .bpfigs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6%;align-items:start;margin:clamp(16px,2vw,40px) 1.8% 0 3.2%}
 .bpfg{position:relative}
-.bpfg>img{display:block;width:100%;height:auto}
+.bpfg>img,.bpfg>picture,.bpfg>picture img{display:block;width:100%;height:auto}
 .bpfigs .bpf{left:0;top:0;width:100%;height:100%}
 @media(max-width:700px){.bpfigs{grid-template-columns:1fr;gap:12px;margin:16px 0 0}}
 .bpbase{aspect-ratio:1920/1030}
@@ -1800,6 +1800,8 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* science glass card rows → swipe */
 .s-grid3,.sb-3{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
 .s-grid3>*,.sb-3>.sb-c{flex:0 0 86%;scroll-snap-align:start;min-width:0}.s-grid3::-webkit-scrollbar,.sb-3::-webkit-scrollbar{display:none}.sb-3>.sb-e{display:none}
+.glass3.s-grid3>*{flex:0 0 64%!important}
+.tri-pl{display:inline-block!important;width:auto!important;white-space:nowrap;letter-spacing:.1em!important}
 .sb-3{display:flex!important;flex-direction:column;overflow:visible!important;scroll-snap-type:none!important;gap:10px!important}
 .sb-3::before,.sb-3::after{display:none!important}
 .sb-3>.sb-c{flex:none!important;width:100%}
@@ -1853,7 +1855,9 @@ html,body{overflow-x:clip}
 .bpfigs::-webkit-scrollbar{display:none}
 .bpfigs>*{flex:0 0 86%;scroll-snap-align:start;min-width:0}
 .bpfigs>.bpfg{aspect-ratio:1097/874;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.bpfigs>.bpfg>img{width:100%;height:100%;object-fit:contain}
+.bpfigs>.bpfg{border:1px solid rgba(255,255,255,.58);box-sizing:border-box}
+.bpfigs>.bpfg>picture{display:block;width:100%;height:100%;padding:10px;box-sizing:border-box}
+.bpfigs>.bpfg>picture img{display:block;width:100%;height:100%;object-fit:contain}
 
 /* line products: descriptions open by tap (Таня 2026-12-19) */
 .pk3-card h3{display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -1873,7 +1877,10 @@ html,body{overflow-x:clip}
 .nav .links{display:flex!important}
 #code .crow{grid-template-columns:1fr!important;gap:18px!important}
 .intro2{padding-top:88px!important;padding-bottom:120px!important}
-.wk-c{min-height:240px!important}
+.wk-stage{align-items:flex-start!important}.wk-c{min-height:0!important;aspect-ratio:auto!important}
+.wk-c .wk-txt{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;padding:92px 18px 18px}
+.wk-c .wk-txt>b{font-size:24px!important;white-space:normal}
+.wk-c .wk-d{font-size:14px!important;line-height:1.45}
 .lcar .lctrack{overflow:hidden}
 /* footer: two columns, first and last full width (as in «Інша Жінка») */
 footer .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:36px 20px!important}
