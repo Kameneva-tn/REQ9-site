@@ -1961,3 +1961,8 @@ footer .fgrid li{margin-bottom:6px!important}
 .hero .title.co2 h1 .r9l{height:.818em;margin-left:.054em}
 @media(max-width:860px){.s-sec:has(.s-fib) .s-lead{background:linear-gradient(90deg,#d9e5f1,#e2ecf6 50%,#e7f2f8)!important}} /* Таня 2026-12-19: lead on fibroblast blue */
 @media(max-width:860px){.s-sec:has(.s-fib) .s-lead{margin:0 -4.7vw!important;padding:24px 4.7vw 28px!important;max-width:none!important}.s-sec:has(.s-fib){padding-bottom:0!important}}
+.hero .title.co2 h1{font-size:clamp(44.4px,7.92vw,155.2px)!important}
+.hero .title.co2 h1 .r9l{height:.93em;margin-left:.061em}
+.hero .title.co2 h1{font-weight:800!important} /* Таня 2026-12-19: CODE FIRST bold */
+.hero .title.co2 h1 .r9l{margin-left:.026em}
+.hero .title.co2 .kick{margin-left:clamp(1px,.22vw,4.3px)!important}
