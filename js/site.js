@@ -289,3 +289,6 @@ matchMedia('(min-width:861px)').addEventListener('change',e=>{if(e.matches)set(f
 
 /* 2026-12-19 MOBILE line products: description opens by tap on the card (Таня) */
 document.addEventListener('click',e=>{const c=e.target.closest('.pk3-card');if(!c||!matchMedia('(max-width:860px)').matches)return;e.preventDefault();const it=c.closest('.pk3-it');const o=!it.classList.contains('open');it.classList.toggle('open',o);c.setAttribute('aria-expanded',String(o))});
+
+/* mobile: specification opens by tap */
+document.querySelectorAll('.pdp-sh').forEach(h=>{h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');const tg=()=>{if(!matchMedia('(max-width:860px)').matches)return;const o=!h.classList.contains('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',String(o))};h.addEventListener('click',tg);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}})});
