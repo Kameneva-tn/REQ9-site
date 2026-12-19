@@ -1932,3 +1932,8 @@ footer .fgrid li{margin-bottom:6px!important}
 .hero .title.co2 .hlogo3{display:block;height:clamp(40px,5.6vw,108px);width:auto;margin:0 0 clamp(10px,1vw,20px);filter:brightness(0) invert(1)}
 .hero .title.co2 h1 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .hero .title.co2 .kick{margin:clamp(14px,1.4vw,26px) 0 0!important}
+
+/* 2026-12-19 Таня: hero REQ9 logo in lime; logo + kick aligned to the C ink edge of CODE FIRST */
+.hero .title.co2 .hlogo3{filter:none;aspect-ratio:568.12/194.57;background:var(--lime);-webkit-mask:url(../img/req9-logo.svg) left center/contain no-repeat;mask:url(../img/req9-logo.svg) left center/contain no-repeat}
+.hero .title.co2 .hlogo3,.hero .title.co2 .kick{margin-left:clamp(2.6px,.5vw,9.8px)!important}
+.hero .title.co2 h1{font-weight:300!important} /* Таня 2026-12-19: CODE FIRST in Onest at the logo's stroke weight */
