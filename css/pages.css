@@ -1821,6 +1821,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* clip wide decorative layers */
 .semhud,.s-hero,.rg,.rmap{overflow-x:clip}
 html,body{overflow-x:clip}
+.dside .acts{display:none!important}
 .hero .glass{width:12%!important}
 footer .fgrid ul{gap:5px!important}footer .fgrid ul li{line-height:1.2!important;margin:0!important;padding:0!important}
 footer .fgrid ul li a{line-height:1.2!important}
