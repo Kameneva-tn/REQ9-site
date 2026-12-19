@@ -1959,3 +1959,5 @@ footer .fgrid li{margin-bottom:6px!important}
 /* Таня 2026-12-19: CODE FIRST optically = logo: smaller + thinner, logo keeps its size */
 .hero .title.co2 h1{font-size:clamp(50.4px,9vw,176.4px)!important;font-weight:200!important}
 .hero .title.co2 h1 .r9l{height:.818em;margin-left:.054em}
+@media(max-width:860px){.s-sec:has(.s-fib) .s-lead{background:linear-gradient(90deg,#d9e5f1,#e2ecf6 50%,#e7f2f8)!important}} /* Таня 2026-12-19: lead on fibroblast blue */
+@media(max-width:860px){.s-sec:has(.s-fib) .s-lead{margin:0 -4.7vw!important;padding:24px 4.7vw 28px!important;max-width:none!important}.s-sec:has(.s-fib){padding-bottom:0!important}}
