@@ -1909,5 +1909,9 @@ footer .fgrid>ul:last-child li{margin:0!important;padding:0!important;font-size:
 /* footer: two columns, first and last full width (as in «Інша Жінка») */
 footer .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:36px 20px!important}
 footer .fgrid>div:first-child,footer .fgrid>div:last-child{grid-column:1/-1}
+footer .fbrand{display:grid!important;grid-template-columns:auto 1fr;align-items:center;gap:16px}
+footer .fbrand img{margin:0!important;width:84px!important}footer .fbrand .about{grid-column:2!important;margin:0!important}
+footer .fbrand .about,footer .fgrid li{font-size:9.5px!important;line-height:1.5!important;letter-spacing:.06em!important}
+footer .fgrid li{margin-bottom:6px!important}
 }
 @media(max-width:860px) and (hover:none){.wk-stage:hover .wk-c:not(:hover){filter:none!important;transform:none!important}}
