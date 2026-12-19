@@ -1826,7 +1826,8 @@ footer .fgrid>ul:last-child li{margin:0!important;padding:0!important;font-size:
 .pano{height:95vw!important}
 .pano img{width:142%!important;left:-21%!important;top:0!important}
 .defs-top{position:relative}
-.defs-kv{position:relative;z-index:3;margin:-166px 12px 0!important;padding:12px 14px!important;border-radius:10px;border:0!important;background:linear-gradient(135deg,rgba(255,255,255,.42),rgba(255,255,255,.14) 60%,rgba(255,255,255,.26));-webkit-backdrop-filter:blur(12px) saturate(1.35) brightness(1.1);backdrop-filter:blur(12px) saturate(1.35) brightness(1.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 1px 0 0 rgba(255,255,255,.4),inset 0 0 0 1px rgba(255,255,255,.35),0 12px 32px -14px rgba(20,22,26,.28)}
+.defs-kv{position:relative;z-index:3;margin:-128px 0 -34px!important;padding:14px var(--hx)!important;border-radius:0;border:0!important;background:rgba(246,246,247,.5);-webkit-backdrop-filter:blur(26px) saturate(1.25) brightness(1.06);backdrop-filter:blur(26px) saturate(1.25) brightness(1.06);box-shadow:none}
+.defs-ph{z-index:1}
 .defs-kv dt{color:#2B2E33!important}.defs-kv dd{color:#4A4E55!important}
 /* science fibroblast on phones (Таня 2026-12-19): research points as numbered lime dots ON the image, their meaning in a list ABOVE it */
 .s-sec:has(.s-fib){display:flex;flex-direction:column}
