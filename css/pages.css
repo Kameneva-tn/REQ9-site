@@ -1800,7 +1800,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* science glass card rows → swipe */
 .s-grid3,.sb-3{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
 .s-grid3>*,.sb-3>.sb-c{flex:0 0 86%;scroll-snap-align:start;min-width:0}.s-grid3::-webkit-scrollbar,.sb-3::-webkit-scrollbar{display:none}.sb-3>.sb-e{display:none}
-.glass3.s-grid3>*{flex:0 0 64%!important}
+.s-grid3>*{flex:0 0 64%!important;translate:none!important;transform:none!important}.s-grid3{padding:4px 20px 14px 0!important;scroll-padding-left:0}.s-grid3 .sc-card b{white-space:normal!important}
 .tri-pl{display:inline-block!important;width:auto!important;white-space:nowrap;letter-spacing:.1em!important}
 .sb-3{display:flex!important;flex-direction:column;overflow:visible!important;scroll-snap-type:none!important;gap:10px!important}
 .sb-3::before,.sb-3::after{display:none!important}
