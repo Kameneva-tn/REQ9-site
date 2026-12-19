@@ -1821,6 +1821,10 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* clip wide decorative layers */
 .semhud,.s-hero,.rg,.rmap{overflow-x:clip}
 html,body{overflow-x:clip}
+.hero .glass{width:12%!important}
+footer .fgrid ul{gap:5px!important}footer .fgrid ul li{line-height:1.2!important;margin:0!important;padding:0!important}
+footer .fgrid ul li a{line-height:1.2!important}
+footer .fgrid ul:last-child li{margin:0!important}
 .s-grid3,.wk-stage,.bpfigs,.bams .ba.on{overflow-y:hidden!important;overscroll-behavior-y:auto}
 .s-grid3{padding-top:10px!important;padding-bottom:22px!important}
 .s-grid3::before{display:none!important}
@@ -1831,7 +1835,7 @@ footer .fgrid>ul:last-child li{margin:0!important;padding:0!important;font-size:
 .pano{height:95vw!important}
 .pano img{width:142%!important;left:-21%!important;top:0!important}
 .defs-top{position:relative}
-.defs-kv{position:relative;z-index:3;margin:-128px 0 -34px!important;padding:14px var(--hx)!important;border-radius:0;border:0!important;background:rgba(246,246,247,.5);-webkit-backdrop-filter:blur(26px) saturate(1.25) brightness(1.06);backdrop-filter:blur(26px) saturate(1.25) brightness(1.06);box-shadow:none}
+.defs-kv{position:relative;z-index:3;margin:-128px 0 -34px!important;padding:14px var(--hx)!important;border-radius:0;border:0!important;background:rgba(246,246,247,.28);-webkit-backdrop-filter:blur(18px) saturate(1.2) brightness(1.04);backdrop-filter:blur(18px) saturate(1.2) brightness(1.04);box-shadow:none}
 .defs-ph{z-index:1}
 .defs-kv dt{color:#2B2E33!important}.defs-kv dd{color:#4A4E55!important}
 /* science fibroblast on phones (Таня 2026-12-19): research points as numbered lime dots ON the image, their meaning in a list ABOVE it */
