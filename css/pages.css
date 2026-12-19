@@ -1948,3 +1948,6 @@ footer .fgrid li{margin-bottom:6px!important}
 .phero2 .bgw .bg{width:118%!important;max-width:none!important;left:-9%!important;right:auto!important}
 .phero2 .nums2.ng{margin-top:-8px!important}
 }
+/* Таня 2026-12-19: REQ9 and CODE FIRST as one Onest h1, same size/weight; kick aligned to the letters */
+.hero .title.co2 h1{line-height:.92!important}
+.hero .title.co2 h1 .r9{margin-left:-.035em}
