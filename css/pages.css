@@ -1827,6 +1827,8 @@ html,body{overflow-x:clip}
 .semhud .sh-scan{left:0!important;right:0!important}
 .semhud .sh-cap{display:none}
 .semhud .sh-zoom{right:var(--hx)!important;left:auto;bottom:14px!important}
+.semhud .sh-glass.r{min-height:0!important;height:96px!important;padding-top:0!important;padding-bottom:0!important;padding-right:140px!important;row-gap:6px!important}
+.semhud .sh-zoom{bottom:34px!important}
 
 /* line blueprint on phones (Таня 2026-12-19): syringe animation big, full screen (stood upright), FIG 1–3 = horizontal swipe carousel */
 .bpw{height:100svh;min-height:560px;overflow:hidden;background:#000}
