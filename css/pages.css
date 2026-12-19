@@ -1951,3 +1951,4 @@ footer .fgrid li{margin-bottom:6px!important}
 /* Таня 2026-12-19: REQ9 and CODE FIRST as one Onest h1, same size/weight; kick aligned to the letters */
 .hero .title.co2 h1{line-height:.92!important}
 .hero .title.co2 h1 .r9{margin-left:-.035em}
+@media(max-width:860px){.mnav-l a{font:400 22px/1.15 "Roboto Mono",monospace!important;letter-spacing:-.01em!important}} /* Таня 2026-12-19: menu sections in Roboto Mono */
