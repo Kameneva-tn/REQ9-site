@@ -1967,6 +1967,6 @@ footer .fgrid li{margin-bottom:6px!important}
 .hero .title.co2 h1 .r9l{margin-left:.026em}
 .hero .title.co2 .kick{margin-left:clamp(1px,.22vw,4.3px)!important}
 @media(min-width:861px){.s-sec:has(.s-fib) .s-lead{margin:0 -4.7vw!important;max-width:none!important;padding:clamp(24px,2.8vw,54px) calc(4.7vw + 21%) clamp(28px,3.2vw,62px) 4.7vw!important;background:linear-gradient(90deg,#d9e5f1,#e2ecf6 50%,#e7f2f8)}} /* Таня 2026-12-19: desktop lead on fibroblast blue */
-.hero .title.co2 h1{font-weight:500!important} /* Таня 2026-12-19: thinner */
+.hero .title.co2 h1{font-weight:300!important} /* Таня 2026-12-19: thin like the logo */
 .hero .title.co2 h1 .r9l{margin-left:.044em}
 .hero .title.co2 .kick{margin-left:clamp(1px,.36vw,7px)!important}
