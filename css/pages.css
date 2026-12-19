@@ -1821,6 +1821,9 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* clip wide decorative layers */
 .semhud,.s-hero,.rg,.rmap{overflow-x:clip}
 html,body{overflow-x:clip}
+.s-grid3,.wk-stage,.bpfigs,.bams .ba.on{overflow-y:hidden!important;overscroll-behavior-y:auto}
+.s-grid3{padding-top:10px!important;padding-bottom:22px!important}
+.s-grid3::before{display:none!important}
 .pdp-im img:not(.pdp-syr){object-position:22% 50%!important}
 .pdp-im .pdp-syr{right:20%!important;z-index:2}
 footer .fgrid>ul:last-child{grid-column:1/-1;display:flex!important;flex-wrap:nowrap;justify-content:space-between;gap:5px;margin-top:8px;white-space:nowrap}
