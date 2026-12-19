@@ -9,12 +9,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@200;300;400;500;600;800&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=3">
-<link rel="stylesheet" href="css/pages.css?v=438">
+<link rel="stylesheet" href="css/pages.css?v=439">
 </head>
 <body>
 
 <header class="hero">
-  <video poster="img/hero.jpg" autoplay muted loop playsinline data-mposter="img/hero-m.jpg" aria-label="Відеоряд: обличчя, шкіра, фібробласт, колаген"><source src="img/hero-m.mp4" media="(max-width:860px) and (orientation:portrait)" type="video/mp4"><source src="img/hero.mp4" type="video/mp4"></video>
+  <video data-dposter="img/hero.jpg" autoplay muted loop playsinline data-mposter="img/hero-m.jpg" aria-label="Відеоряд: обличчя, шкіра, фібробласт, колаген" data-msrc="img/hero-m.mp4" data-dsrc="img/hero.mp4"></video><script>(function(v){var m=screen.width<=600||matchMedia("(max-width:860px) and (orientation:portrait)").matches;v.poster=m?v.dataset.mposter:v.dataset.dposter;v.src=m?v.dataset.msrc:v.dataset.dsrc})(document.currentScript.previousElementSibling)</script>
   <div class="shade" aria-hidden="true"></div><div class="glass l" aria-hidden="true"></div><div class="glass r" aria-hidden="true"></div>
   <canvas class="hero-grid" aria-hidden="true"></canvas>
   <div class="ihdr"><div class="hline"><i></i></div><nav class="nav" aria-label="Головне меню">
@@ -65,7 +65,7 @@
   <h2 class="h2">Ми не зупиняємось на одному методі.</h2>
   <p class="lead2">Більшість виробників стають заручниками одного методу. Ми йдемо від кінцевої мети: перевіряємо підходи, методи і саму логіку процедури.</p>
   </div><ol class="acc">
-    <li class="open"><button type="button" aria-expanded="true"><i>01</i><h4>Аналізуємо протоколи</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>Знаходимо, де процедура втрачає результат, і працюємо саме там.</p></div></li>
+    <li><button type="button" aria-expanded="false"><i>01</i><h4>Аналізуємо протоколи</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>Знаходимо, де процедура втрачає результат, і працюємо саме там.</p></div></li>
     <li><button type="button" aria-expanded="false"><i>02</i><h4>Відбираємо формули</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>Порівнюємо біотехнологічні рішення і залишаємо найдієвіші, орієнтуючись на результат у тканині.</p></div></li>
     <li><button type="button" aria-expanded="false"><i>03</i><h4>Перевіряємо в лабораторії</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>Багатофакторна оцінка і лабораторні дослідження на кожному етапі розробки.</p></div></li>
     <li><button type="button" aria-expanded="false"><i>04</i><h4>Виводимо точний код дії</h4><span class="pm" aria-hidden="true"></span></button><div class="ab"><p>Алгоритм × формула. Точна формула в перевіреному протоколі дає більше, ніж кожне з них окремо.</p></div></li>
