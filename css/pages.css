@@ -1801,6 +1801,27 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* clip wide decorative layers */
 .semhud,.s-hero,.rg,.rmap{overflow-x:clip}
 html,body{overflow-x:clip}
+/* line blueprint on phones (Таня 2026-12-19): syringe animation big, full screen (stood upright), FIG 1–3 = horizontal swipe carousel */
+.bpw{height:100svh;min-height:560px;overflow:hidden;background:#000}
+.bpw .bpbase{display:none}
+.bpw .bpsy{left:50%!important;top:50%!important;width:min(200vw,104svh)!important;transform:translate(-50%,-50%) rotate(-59deg)}
+.bpw .bpk{rotate:59deg;transform-origin:0 0}
+.bpw .bpk:nth-child(1) .t,.bpw .bpk:nth-child(2) .t{left:14px!important;right:auto!important;top:0!important;bottom:auto!important;transform:translateY(-50%)!important;text-align:left}
+.bpw .bpk:nth-child(4) .t{left:auto!important;right:14px!important;top:0!important;bottom:auto!important;transform:translateY(-50%)!important;text-align:right}
+.bpw .bpk .t b{font-size:12px!important}
+.bpfigs{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;margin:16px 0 0!important}
+.bpfigs::-webkit-scrollbar{display:none}
+.bpfigs>*{flex:0 0 86%;scroll-snap-align:start;min-width:0}
+
+/* line products: descriptions open by tap (Таня 2026-12-19) */
+.pk3-card h3{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pk3-card h3::after{content:'+';flex:none;width:22px;height:22px;display:grid;place-items:center;border:1px solid currentColor;border-radius:50%;font:300 16px/1 Onest,sans-serif;transition:transform .35s cubic-bezier(.16,1,.3,1),background .25s,color .25s,border-color .25s}
+.pk3-it.open .pk3-card h3::after{transform:rotate(45deg);background:#E6FF6B;border-color:#E6FF6B;color:#141416}
+.pk3-card{cursor:pointer}
+.pk3{align-items:start!important}.pk3-card h3{font-size:15px!important;min-width:0}.pk3-card h3::after{width:20px;height:20px;font-size:15px}
+.pk3-card p{max-height:0;overflow:hidden;opacity:0;margin-top:0!important;transition:max-height .45s cubic-bezier(.16,1,.3,1),opacity .3s,margin-top .3s}
+.pk3-it.open .pk3-card p{max-height:260px;opacity:1;margin-top:10px!important}
+
 .nav .links{display:flex!important}
 #code .crow{grid-template-columns:1fr!important;gap:18px!important}
 .intro2{padding-top:88px!important;padding-bottom:120px!important}

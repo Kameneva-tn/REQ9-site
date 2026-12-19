@@ -274,8 +274,7 @@ const ph=nav.querySelector('.hph'),ic=[...nav.querySelectorAll('.hct .hic')],lan
 const m=document.createElement('div');m.className='mnav';m.id='mnav';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Меню');
 m.innerHTML='<div class="mnav-top"><img src="img/req9-logo.svg" alt="REQ9"><button type="button" class="mnav-x" aria-label="Закрити меню"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>'
  +'<nav class="mnav-l" aria-label="Мобільне меню">'+L.map((x,i)=>'<a href="'+x[0]+'"'+(x[0]===cur?' aria-current="page"':'')+'>'+x[1]+'<i>0'+(i+1)+'</i></a>').join('')+'</nav>'
- +'<div class="mnav-c">'+(ph?'<a class="ph" href="'+ph.getAttribute('href')+'">'+ph.textContent+'</a>':'')+ic.map(a=>'<a href="'+a.getAttribute('href')+'"'+(a.target?' target="_blank" rel="noopener"':'')+'>'+a.innerHTML+a.getAttribute('aria-label')+'</a>').join('')+(lang?'<a href="'+lang.getAttribute('href')+'" lang="en">EN</a>':'')+'</div>'
- +'<a class="btn" href="distributors.html">Знайти дистриб’ютора →</a>';
+ +'<div class="mnav-c">'+(ph?'<a class="ph" href="'+ph.getAttribute('href')+'">'+ph.textContent+'</a>':'')+ic.map(a=>'<a href="'+a.getAttribute('href')+'"'+(a.target?' target="_blank" rel="noopener"':'')+'>'+a.innerHTML+a.getAttribute('aria-label')+'</a>').join('')/* EN removed (Таня 2026-12-19) */+'</div>';
 document.body.appendChild(m);
 const b=document.createElement('button');b.type='button';b.className='burger';b.setAttribute('aria-label','Меню');b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','mnav');
 b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>';
@@ -287,3 +286,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.documentEl
 matchMedia('(min-width:861px)').addEventListener('change',e=>{if(e.matches)set(false)});})();
 /* 2026-12-19 MOBILE: vertical posters to match the vertical videos */
 (()=>{if(!matchMedia('(max-width:860px) and (orientation:portrait)').matches)return;document.querySelectorAll('video[data-mposter]').forEach(v=>v.poster=v.dataset.mposter)})();
+
+/* 2026-12-19 MOBILE line products: description opens by tap on the card (Таня) */
+document.addEventListener('click',e=>{const c=e.target.closest('.pk3-card');if(!c||!matchMedia('(max-width:860px)').matches)return;e.preventDefault();const it=c.closest('.pk3-it');const o=!it.classList.contains('open');it.classList.toggle('open',o);c.setAttribute('aria-expanded',String(o))});
