@@ -1875,7 +1875,7 @@ html,body{overflow-x:clip}
 .pk3{align-items:start!important}.pk3-card h3{font-size:15px!important;min-width:0}.pk3-card h3::after{width:20px;height:20px;font-size:15px}
 .pk3-card p{max-height:0;overflow:hidden;opacity:0;margin-top:0!important;transition:max-height .45s cubic-bezier(.16,1,.3,1),opacity .3s,margin-top .3s}
 .pk3-it.open .pk3-card p{max-height:260px;opacity:1;margin-top:10px!important}
-.pk3-it.on .pk3-tag{position:absolute;z-index:3;top:42px;left:20px;margin:0!important;padding:5px 12px!important;font:400 10px/1 "Roboto Mono",monospace!important;letter-spacing:.08em}
+.pk3-it.on .pk3-tag{display:none!important}
 .pk3-card{padding-right:10px!important;padding-left:12px!important}
 .pk3-card h3{width:100%;box-sizing:border-box;font-size:13px!important;gap:6px!important}
 .pk3-card h3::after{margin-left:auto}
