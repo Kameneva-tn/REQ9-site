@@ -207,7 +207,8 @@ new MutationObserver(fill).observe(document.documentElement,{attributes:true,att
 const PX='.pkc,.faces>*,.sc-card,.s-years li,.s-kda,.mgrid>*,.labcap,.nums2>*,.codecards>*,.ccard,.card,.lpanel,[data-px]';
 const bl=[...document.querySelectorAll(PX)].filter(e=>!e.closest('.hero,.syr,.ihdr,.gate,.semhud'));
 bl.forEach((e,i)=>{e._k=e.dataset.px?+e.dataset.px:[.05,.09,.07][i%3];e.style.willChange='translate'});
-let tick=false;function upd(){tick=false;const H=innerHeight;bl.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>H+200)return;
+const MQ=matchMedia('(max-width:860px)');const SW='.s-grid3,.sb-3,.wk-stage,.bams,.bpfigs,.lcar';
+let tick=false;function upd(){tick=false;const H=innerHeight;bl.forEach(e=>{if(MQ.matches&&e.closest(SW)){if(e.style.translate)e.style.translate='';return}const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>H+200)return;
  const c=(r.top+r.height/2-H/2);const y=Math.max(-48,Math.min(48,-c*e._k));e.style.translate='0 '+y.toFixed(1)+'px'})}
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
 })();
@@ -295,3 +296,5 @@ document.querySelectorAll('.pdp-sh').forEach(h=>{h.setAttribute('role','button')
 
 /* mobile science: research cards open by tap */
 document.querySelectorAll('.sb-3 .sb-c').forEach(c=>{const h=c.querySelector('h3');if(!h)return;h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');const tg=()=>{if(!matchMedia('(max-width:860px)').matches)return;const o=!c.classList.contains('open');c.classList.toggle('open',o);h.setAttribute('aria-expanded',String(o))};h.addEventListener('click',tg);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}})});
+/* fibroblast numbered dots: same on-screen size as list dots (20px) */
+(function(){const sv=document.querySelector('.s-fib .fibk');if(!sv)return;const fit=()=>{const b=sv.getBoundingClientRect();if(!b.width)return;const k=Math.max(b.width/2450,b.height/1254);sv.querySelectorAll('.m').forEach(c=>c.setAttribute('r',(10/k).toFixed(1)));sv.querySelectorAll('.n').forEach(t=>t.style.fontSize=(11/k).toFixed(1)+'px');sv.style.setProperty('--rr',(13/k).toFixed(1)+'px')};fit();addEventListener('resize',fit)})();

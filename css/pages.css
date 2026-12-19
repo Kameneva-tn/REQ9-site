@@ -1818,6 +1818,8 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* clip wide decorative layers */
 .semhud,.s-hero,.rg,.rmap{overflow-x:clip}
 html,body{overflow-x:clip}
+footer .fgrid>ul:last-child{grid-column:1/-1;display:flex!important;flex-wrap:nowrap;justify-content:space-between;gap:5px;margin-top:8px;white-space:nowrap}
+footer .fgrid>ul:last-child li{margin:0!important;padding:0!important;font-size:7px!important;letter-spacing:0!important;line-height:1!important;white-space:nowrap}
 .pano{height:95vw!important}
 .pano img{width:142%!important;left:-21%!important;top:0!important}
 .defs-top{position:relative}
@@ -1832,7 +1834,7 @@ html,body{overflow-x:clip}
 .s-fib .fibk rect,.s-fib .fibk text:not(.n),.s-fib .fibk circle:not(.m):not(.r){display:none}
 .s-fib .fibk .m{display:inline;fill:#E6FF6B;stroke:none}
 .s-fib .fibk .n{display:inline;font:600 84px Onest,sans-serif;fill:#141416;text-anchor:middle;dominant-baseline:central}
-.s-fib .fibk circle.r{r:76px;stroke-width:5}
+.s-fib .fibk circle.r{r:var(--rr,76px);stroke-width:5}
 .fibl li{padding-left:32px!important}.fibl li::before{left:0!important;top:9px!important;position:absolute!important}
 
 /* science SEM hero on phones (Таня 2026-12-19): glass panels as TOP and BOTTOM bands, less information */
