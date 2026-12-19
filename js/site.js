@@ -269,7 +269,7 @@ document.querySelectorAll('.batab').forEach(b=>b.addEventListener('click',()=>{c
 /* 2026-12-19 MOBILE: burger + full-screen menu (Таня, принципи «Інша Жінка») */
 (()=>{const nav=document.querySelector('.ihdr .nav, .hero .nav');if(!nav)return;
 const links=[...nav.querySelectorAll('.links a')].filter(a=>!a.classList.contains('hlogo'));
-const L=[['index.html','Про компанію'],['line.html','Лінійка'],['amino.html','REQ9 AMINOCODE'],['science.html','R&D/Science'],['distributors.html','Дистриб’ютори']];
+const L=[['index.html','Про компанію'],['line.html','Лінійка'],['amino.html','REQ9/AMINOCODE'],['science.html','R&D/Science'],['distributors.html','Дистриб’ютори']];
 const cur=(location.pathname.split('/').pop()||'index.html');
 const ph=nav.querySelector('.hph'),ic=[...nav.querySelectorAll('.hct .hic')],lang=nav.querySelector('.lang1');
 const m=document.createElement('div');m.className='mnav';m.id='mnav';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Меню');

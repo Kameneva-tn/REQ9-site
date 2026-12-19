@@ -1926,3 +1926,7 @@ footer .fgrid li{margin-bottom:6px!important}
 @media(max-width:860px) and (hover:none){.wk-stage:hover .wk-c:not(:hover){filter:none!important;transform:none!important}}
 /* 2026-12-19 desktop: faces bigger with more shoulders, no gap to pipette block (Таня) */
 @media(min-width:861px){.pano{height:62vw!important}.pano img{width:130%!important;left:-15%!important;top:-2vw!important}.defs{padding-top:0!important}.defs-kv{padding-top:clamp(28px,3vw,56px)!important}.defs-ph{top:0!important}}
+/* 2026-12-19 home hero: REQ9 logo → CODE FIRST → lime kick plate below (Таня) */
+.hero .title.co2 .hlogo3{display:block;height:clamp(40px,5.6vw,108px);width:auto;margin:0 0 clamp(10px,1vw,20px);filter:brightness(0) invert(1)}
+.hero .title.co2 h1 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero .title.co2 .kick{margin:clamp(14px,1.4vw,26px) 0 0!important}
