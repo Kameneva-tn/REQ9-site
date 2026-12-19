@@ -292,3 +292,6 @@ document.addEventListener('click',e=>{const c=e.target.closest('.pk3-card');if(!
 
 /* mobile: specification opens by tap */
 document.querySelectorAll('.pdp-sh').forEach(h=>{h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');const tg=()=>{if(!matchMedia('(max-width:860px)').matches)return;const o=!h.classList.contains('open');h.classList.toggle('open',o);h.setAttribute('aria-expanded',String(o))};h.addEventListener('click',tg);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}})});
+
+/* mobile science: research cards open by tap */
+document.querySelectorAll('.sb-3 .sb-c').forEach(c=>{const h=c.querySelector('h3');if(!h)return;h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');const tg=()=>{if(!matchMedia('(max-width:860px)').matches)return;const o=!c.classList.contains('open');c.classList.toggle('open',o);h.setAttribute('aria-expanded',String(o))};h.addEventListener('click',tg);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}})});
