@@ -1970,3 +1970,8 @@ footer .fgrid li{margin-bottom:6px!important}
 .hero .title.co2 h1{font-weight:300!important} /* Таня 2026-12-19: thin like the logo */
 .hero .title.co2 h1 .r9l{margin-left:.044em}
 .hero .title.co2 .kick{margin-left:clamp(1px,.36vw,7px)!important}
+/* Таня 2026-12-19 FINAL: REQ9 + CODE FIRST both Onest 600 text, same size */
+.hero .title.co2 h1{font-weight:600!important}
+.hero .title.co2 h1 .r9{margin-left:0}
+.hero .title.co2 h1 .r9{margin-left:-.044em}
+.hero .title.co2 .kick{margin-left:clamp(.5px,.28vw,5.5px)!important}
