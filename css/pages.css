@@ -1821,6 +1821,8 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* clip wide decorative layers */
 .semhud,.s-hero,.rg,.rmap{overflow-x:clip}
 html,body{overflow-x:clip}
+.pdp-im img:not(.pdp-syr){object-position:22% 50%!important}
+.pdp-im .pdp-syr{right:20%!important;z-index:2}
 footer .fgrid>ul:last-child{grid-column:1/-1;display:flex!important;flex-wrap:nowrap;justify-content:space-between;gap:5px;margin-top:8px;white-space:nowrap}
 footer .fgrid>ul:last-child li{margin:0!important;padding:0!important;font-size:7px!important;letter-spacing:0!important;line-height:1!important;white-space:nowrap}
 .pano{height:95vw!important}
