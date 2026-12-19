@@ -1752,6 +1752,7 @@ body{position:relative}
 .nav .hwa{display:inline-flex}.nav .hwa svg{width:13px;height:13px}
 footer .fgrid a{color:inherit;text-decoration:none}
 
+.s-fib .fibk .m,.s-fib .fibk .n{display:none}
 /* ================= MOBILE 2026-12-19 (Таня: адаптація під мобайл за принципами «Інша Жінка»: 860px, поля 20px, бургер, ряди карток = свайп 84%, вертикальні відео) ================= */
 .burger,.mnav{display:none}
 @media(max-width:860px){
@@ -1774,7 +1775,8 @@ html.menu-open,html.menu-open body{overflow:hidden}
 .mnav-l a[aria-current]{color:#E6FF6B}
 .mnav-c{display:flex;flex-wrap:wrap;gap:10px;font:300 13px/1 "Roboto Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
 .mnav-c a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.22);color:#F3F4F6;text-decoration:none}
-.mnav-c a.ph{flex-basis:100%;justify-content:center}
+.mnav-c{display:grid!important;grid-template-columns:1fr 1fr}.mnav-c a{justify-content:center}
+.mnav-c a.ph{grid-column:1/-1;justify-content:center}
 .mnav-c svg{width:16px;height:16px}
 .mnav .btn{display:flex;justify-content:center;align-items:center;margin-top:10px;min-height:48px;background:#E6FF6B;color:#141416;text-decoration:none;font:500 12px/1 "Roboto Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
 /* first screens: full phone height, vertical video */
@@ -1801,6 +1803,18 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* clip wide decorative layers */
 .semhud,.s-hero,.rg,.rmap{overflow-x:clip}
 html,body{overflow-x:clip}
+/* science fibroblast on phones (Таня 2026-12-19): research points as numbered lime dots ON the image, their meaning in a list ABOVE it */
+.s-sec:has(.s-fib){display:flex;flex-direction:column}
+.s-sec:has(.s-fib) .fibl{order:-1;margin:0 0 18px!important;counter-reset:fl}
+.fibl li{counter-increment:fl}
+.fibl li::before{content:counter(fl)!important;width:20px!important;height:20px!important;display:grid!important;place-items:center;font:600 11px/1 Onest,sans-serif;color:#141416;background:#E6FF6B!important;border:1px solid #1A1C20!important;border-radius:50%;box-sizing:border-box}
+.s-fib .fibk{display:block!important}
+.s-fib .fibk rect,.s-fib .fibk text:not(.n),.s-fib .fibk circle:not(.m):not(.r){display:none}
+.s-fib .fibk .m{display:inline;fill:#E6FF6B;stroke:#1A1C20;stroke-width:6}
+.s-fib .fibk .n{display:inline;font:600 84px Onest,sans-serif;fill:#141416;text-anchor:middle;dominant-baseline:central}
+.s-fib .fibk circle.r{r:76px;stroke-width:5}
+.fibl li{padding-left:32px!important}.fibl li::before{left:0!important;top:9px!important;position:absolute!important}
+
 /* science SEM hero on phones (Таня 2026-12-19): glass panels as TOP and BOTTOM bands, less information */
 .semhud .sh-glass{left:0!important;right:0!important;width:auto!important;height:auto!important;border:0!important;padding:0 var(--hx)!important;font-size:10px!important;line-height:1.4}
 .semhud .sh-glass.l{top:0;bottom:auto!important;height:172px!important;flex-direction:row!important;align-items:flex-end!important;justify-content:flex-start!important;gap:18px;padding-bottom:14px!important;border-bottom:1px solid rgba(255,255,255,.16)!important}
