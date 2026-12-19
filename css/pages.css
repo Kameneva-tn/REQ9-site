@@ -1796,7 +1796,7 @@ html.menu-open,html.menu-open body{overflow:hidden}
 /* card rows → horizontal swipe, 84% cards */
 .wk-stage{display:flex!important;flex-direction:row!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;margin:0 -20px;padding:0 20px;height:auto!important}
 .wk-stage::-webkit-scrollbar{display:none}
-.wk-c{flex:0 0 84%!important;scroll-snap-align:start;scroll-margin-left:20px;min-height:300px;height:auto!important}
+.wk-c{flex:0 0 64%!important;scroll-snap-align:start;scroll-margin-left:20px;min-height:300px;height:auto!important}
 .wk-c .wk-more{grid-template-rows:1fr!important}.wk-c .wk-d,.wk-c .wk-btn{opacity:1!important}.wk-c .wk-btn{max-height:60px!important;padding:12px 16px!important;margin-top:14px!important}
 /* before/after: three angles side by side, swipe */
 .bams .ba.on{display:flex!important;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;margin:0;padding:0}
@@ -1898,7 +1898,8 @@ footer .fgrid>ul:last-child li{margin:0!important;padding:0!important;font-size:
 #code .crow{grid-template-columns:1fr!important;gap:18px!important}
 .intro2{padding-top:88px!important;padding-bottom:120px!important}
 .wk-stage{align-items:flex-start!important}.wk-c{min-height:0!important;aspect-ratio:auto!important}
-.wk-c .wk-txt{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;padding:92px 18px 18px}
+.wk-c .wk-txt{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;padding:18px 16px 18px}
+.wk-c .wk-tab,.wk-c .wk-num{display:none!important}
 .wk-c .wk-txt>b{font-size:24px!important;white-space:normal}
 .wk-c .wk-d{display:none!important}
 .lcar .lctrack{overflow:hidden}
