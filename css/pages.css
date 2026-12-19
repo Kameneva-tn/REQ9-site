@@ -1942,3 +1942,9 @@ footer .fgrid li{margin-bottom:6px!important}
 .s-sec:has(.s-fib) .fibl{margin:0 -4.7vw!important;padding:18px calc(4.7vw + 6px) 20px!important;background:linear-gradient(90deg,#d9e5f1,#e2ecf6 50%,#e7f2f8)} /* Таня 2026-12-19: list on the fibroblast image background, attached to it */
 .s-sec:has(.s-fib) .fibl li:last-child{border-bottom:0}
 }
+@media(max-width:860px){ /* Таня 2026-12-19: amino hero boxes raised and bigger, panel covers less */
+.phero2{padding-top:calc(67.06vw + 104px)!important}
+.phero2 .bgw{height:calc(67.06vw + 104px)!important}
+.phero2 .bgw .bg{width:118%!important;max-width:none!important;left:-9%!important;right:auto!important}
+.phero2 .nums2.ng{margin-top:-8px!important}
+}
