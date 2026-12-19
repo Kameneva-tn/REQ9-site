@@ -1955,3 +1955,4 @@ footer .fgrid li{margin-bottom:6px!important}
 /* Таня 2026-12-19: REQ9 line = lime SVG logo at the same size as CODE FIRST letters */
 .hero .title.co2 h1 .r9l{display:inline-block;height:.78em;aspect-ratio:568.12/194.57;vertical-align:0;background:var(--lime);-webkit-mask:url(../img/req9-logo.svg) left bottom/contain no-repeat;mask:url(../img/req9-logo.svg) left bottom/contain no-repeat;margin-bottom:.06em}
 .hero .title.co2 h1 .r9l{height:.736em;margin-left:.049em}
+@media(max-width:860px){.mnav .mnav-l a{font:300 16px/1.2 "Roboto Mono",monospace!important;text-transform:uppercase!important;letter-spacing:.04em!important}} /* Таня 2026-12-19: thin + caps */
