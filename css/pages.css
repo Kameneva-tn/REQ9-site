@@ -1758,7 +1758,7 @@ footer .fgrid a{color:inherit;text-decoration:none}
 :root{--hx:20px}
 .nav .links a:not(.hlogo),.nav .hct,.nav .lang1{display:none!important}
 .ihdr .nav,.hero .nav{gap:10px}
-.ihdr .nav .btn{min-height:40px;padding:0 14px;font-size:11px;white-space:nowrap}
+.nav>.btn{display:none!important} /* Таня 2026-12-19: no Дистриб'ютори button in mobile header (it is in the burger menu) */
 .burger{display:grid;place-items:center;flex:none;width:40px;height:40px;padding:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.45);color:#fff;cursor:pointer;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .burger svg{width:20px;height:20px}
 .mnav{position:fixed;inset:0;z-index:2000;display:flex;flex-direction:column;padding:calc(18px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));background:#0C0C0D;color:#F3F4F6;overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transition:opacity .35s cubic-bezier(.16,1,.3,1),visibility 0s .35s}
