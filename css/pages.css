@@ -1880,7 +1880,7 @@ html,body{overflow-x:clip}
 .wk-stage{align-items:flex-start!important}.wk-c{min-height:0!important;aspect-ratio:auto!important}
 .wk-c .wk-txt{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;padding:92px 18px 18px}
 .wk-c .wk-txt>b{font-size:24px!important;white-space:normal}
-.wk-c .wk-d{font-size:14px!important;line-height:1.45}
+.wk-c .wk-d{display:none!important}
 .lcar .lctrack{overflow:hidden}
 /* footer: two columns, first and last full width (as in «Інша Жінка») */
 footer .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:36px 20px!important}
