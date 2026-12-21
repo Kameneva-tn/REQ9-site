@@ -2070,6 +2070,6 @@ footer .fgrid li{margin-bottom:6px!important}
 #foot .fsoc a,#foot .fsoc span{display:inline-flex;color:#fff;opacity:.85;transition:opacity .2s,color .2s}
 #foot .fsoc svg{width:20px;height:20px;display:block}
 @media(hover:hover){#foot .fsoc a:hover{opacity:1;color:#E6FF6B}}
-@media(max-width:860px){#foot ul:has(.fsoc){display:flex;flex-direction:column}#foot ul .fsoc{order:-1;margin:0 0 26px}}
+@media(max-width:860px){#foot ul:has(.fsoc){display:flex;flex-direction:column}#foot ul .fsoc{order:-1;margin:0 0 22px!important}}
 #foot li.flg{display:none}
-@media(max-width:860px){#foot li.flg{display:list-item}#foot ul .flg:first-of-type{margin-top:.9em}#foot ul.fbot>li:nth-child(-n+2){display:none}}
+@media(max-width:860px){#foot li.flg{display:list-item}#foot ul li.fsoc+li.flg{margin-top:14px!important}#foot ul.fbot>li:nth-child(-n+2){display:none}}
