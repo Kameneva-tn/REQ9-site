@@ -2071,3 +2071,5 @@ footer .fgrid li{margin-bottom:6px!important}
 #foot .fsoc svg{width:20px;height:20px;display:block}
 @media(hover:hover){#foot .fsoc a:hover{opacity:1;color:#E6FF6B}}
 @media(max-width:860px){#foot ul:has(.fsoc){display:flex;flex-direction:column}#foot ul .fsoc{order:-1;margin:0 0 .9em}}
+#foot li.flg{display:none}
+@media(max-width:860px){#foot li.flg{display:list-item}#foot ul .flg:first-of-type{margin-top:.9em}#foot ul.fbot>li:nth-child(-n+2){display:none}}
