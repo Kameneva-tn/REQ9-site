@@ -2070,3 +2070,4 @@ footer .fgrid li{margin-bottom:6px!important}
 #foot .fsoc a,#foot .fsoc span{display:inline-flex;color:#fff;opacity:.85;transition:opacity .2s,color .2s}
 #foot .fsoc svg{width:20px;height:20px;display:block}
 @media(hover:hover){#foot .fsoc a:hover{opacity:1;color:#E6FF6B}}
+@media(max-width:860px){#foot ul:has(.fsoc){display:flex;flex-direction:column}#foot ul .fsoc{order:-1;margin:0 0 .9em}}
